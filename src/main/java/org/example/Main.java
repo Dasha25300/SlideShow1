@@ -1,17 +1,25 @@
 package org.example;
 
-//TIP Для <b>запуска</b> кода нажмите <shortcut actionId="Run"/> или
-// щелкните значок <icon src="AllIcons.Actions.Execute"/> в боковой области.
-public class Main {
-    public static void main(String[] args) {
-        //TIP Нажмите <shortcut actionId="ShowIntentionActions"/>, поместив каретку на выделенный текст
-        // чтобы увидеть, как GIGA IDE предлагает исправить это.
-        System.out.printf("Hello and welcome!");
+import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
+import javafx.scene.layout.BorderPane;
+import javafx.stage.Stage;
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Нажмите <shortcut actionId="Debug"/>, чтобы начать отладку кода. Мы установили одну <icon src="AllIcons.Debugger.Db_set_breakpoint"/> точку останова
-            // для вас, но вы всегда можете добавить еще, нажав <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+public class Main extends Application {
+
+    @Override
+    public void start(Stage primaryStage) throws Exception {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/slideshow-view.fxml"));
+        BorderPane root = loader.load();
+
+        Scene scene = new Scene(root, 900, 700);
+        primaryStage.setTitle("Слайд-шоу");
+        primaryStage.setScene(scene);
+        primaryStage.show();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
     }
 }
