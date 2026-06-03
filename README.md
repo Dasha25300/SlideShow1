@@ -194,4 +194,4 @@ git clone https://github.com/Dasha25300/SlideShow.git
 
 ## Ссылка на репозиторий
 
-[GitHub - Dasha25300/SlideShow](https://github.com/Dasha25300/SlideShow)
+[GitHub - Dasha25300/SlideShow](https://github.com/Dasha25300/SlideShow1)
